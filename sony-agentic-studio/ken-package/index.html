@@ -5,54 +5,64 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Made for Ken Williams — Sony Agentic Studio</title>
 <style>
-  :root { --gold:#c9a227; --gold-soft:#e8c766; --ink:#f2ede3; --muted:#b8ae9c; --bg:#14100c; --card:#1e1812; --line:#3a3126; --accent:#2fa8a0; }
+  :root { --gold:#c9a227; --gold-soft:#e8c766; --ink:#f2ede3; --muted:#b8ae9c; --bg:#14100c; --card:#1e1812; --line:#3a3126; }
   * { box-sizing:border-box; }
-  body { margin:0; background:var(--bg); color:var(--ink); font-family:Georgia,'Times New Roman',serif; font-size:19px; line-height:1.65; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:Georgia,'Times New Roman',serif; font-size:24px; line-height:1.5; }
   a { color:var(--gold-soft); }
-  .wrap { max-width:760px; margin:0 auto; padding:0 22px 80px; }
-  header.cover { text-align:center; padding:64px 22px 40px; background:linear-gradient(180deg,#241c10 0%,#14100c 100%); border-bottom:1px solid var(--line); }
-  header.cover .kicker { font-family:Arial,Helvetica,sans-serif; letter-spacing:.35em; text-transform:uppercase; font-size:12px; color:var(--gold); }
-  header.cover h1 { font-size:44px; line-height:1.15; margin:18px 0 8px; font-weight:normal; }
+  .wrap { max-width:820px; margin:0 auto; padding:0 24px 90px; }
+  header.cover { text-align:center; padding:72px 24px 44px; background:linear-gradient(180deg,#241c10 0%,#14100c 100%); border-bottom:1px solid var(--line); }
+  header.cover .kicker { font-family:Arial,Helvetica,sans-serif; letter-spacing:.35em; text-transform:uppercase; font-size:14px; color:var(--gold); }
+  header.cover h1 { font-size:58px; line-height:1.1; margin:20px 0 10px; font-weight:normal; }
   header.cover h1 em { color:var(--gold-soft); font-style:normal; }
-  header.cover .sub { color:var(--muted); font-size:20px; font-style:italic; }
-  header.cover .madefor { margin-top:26px; display:inline-block; border:1px solid var(--gold); color:var(--gold-soft); padding:8px 18px; border-radius:999px; font-family:Arial,Helvetica,sans-serif; font-size:14px; letter-spacing:.12em; }
-  section { padding:36px 0 8px; }
-  h2 { font-size:28px; line-height:1.3; font-weight:normal; margin:0 0 6px; }
-  h2 .num { color:var(--gold); font-family:Arial,Helvetica,sans-serif; font-size:13px; letter-spacing:.25em; display:block; margin-bottom:6px; }
-  h3 { font-size:21px; font-weight:normal; margin:26px 0 6px; color:var(--gold-soft); }
-  p { margin:0 0 16px; }
-  .lede { font-size:21px; }
+  header.cover .sub { color:var(--muted); font-size:26px; font-style:italic; }
+  header.cover .foryou { margin-top:28px; display:inline-block; border:1px solid var(--gold); color:var(--gold-soft); padding:10px 22px; border-radius:999px; font-family:Arial,Helvetica,sans-serif; font-size:16px; letter-spacing:.1em; }
+  section { padding:44px 0 8px; }
+  h2 { font-size:36px; line-height:1.25; font-weight:normal; margin:0 0 10px; }
+  h2 .num { color:var(--gold); font-family:Arial,Helvetica,sans-serif; font-size:14px; letter-spacing:.25em; display:block; margin-bottom:8px; }
+  p { margin:0 0 18px; }
   .muted { color:var(--muted); }
-  .small { font-size:15px; font-family:Arial,Helvetica,sans-serif; line-height:1.55; }
-  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:22px 22px 8px; margin:20px 0; }
-  .flow { display:flex; gap:12px; flex-wrap:wrap; margin:18px 0; }
-  .flow .step { flex:1 1 200px; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px; }
-  .flow .step b { display:block; font-family:Arial,Helvetica,sans-serif; font-size:13px; letter-spacing:.15em; color:var(--gold); margin-bottom:4px; }
-  .flow .step span { font-size:17px; }
-  audio, video { width:100%; display:block; border-radius:10px; background:#000; }
-  audio { margin:14px 0 6px; }
-  video { margin:14px 0 6px; }
-  .kenlist { list-style:none; padding:0; margin:12px 0 4px; }
-  .kenlist li { padding:12px 0; border-top:1px solid var(--line); cursor:pointer; }
-  .kenlist li:hover { background:#241d13; }
-  .kenlist .t { font-family:Arial,Helvetica,sans-serif; color:var(--gold); font-size:14px; margin-right:10px; white-space:nowrap; }
-  .kenlist q { quotes:"\201C" "\201D"; }
-  blockquote { margin:16px 0; padding:4px 0 4px 18px; border-left:3px solid var(--gold); font-style:italic; }
+  .small { font-size:17px; font-family:Arial,Helvetica,sans-serif; line-height:1.55; }
+  /* $1T block */
+  .t1 { background:linear-gradient(180deg,#2a2113 0%,#1e1812 100%); border:1px solid var(--gold); border-radius:18px; padding:34px 30px 26px; margin:0 0 8px; text-align:center; }
+  .t1 .kicker { font-family:Arial,Helvetica,sans-serif; letter-spacing:.35em; text-transform:uppercase; font-size:14px; color:var(--gold); }
+  .t1 .big { font-size:88px; line-height:1.05; color:var(--gold-soft); margin:12px 0 4px; }
+  .t1 .big span { font-size:34px; color:var(--ink); display:block; }
+  .t1 .what { font-size:26px; font-style:italic; margin:6px 0 18px; }
+  .t1 .capture { display:flex; gap:14px; justify-content:center; flex-wrap:wrap; margin:0 0 18px; }
+  .t1 .capture div { border:1px solid var(--line); border-radius:12px; padding:12px 18px; font-family:Arial,Helvetica,sans-serif; font-size:19px; }
+  .t1 .capture b { color:var(--gold-soft); font-size:24px; display:block; }
+  .t1 p { font-size:21px; margin-bottom:12px; }
+  .t1 .note { font-size:16px; color:var(--muted); font-family:Arial,Helvetica,sans-serif; }
+  /* media */
+  audio, video { width:100%; display:block; border-radius:12px; background:#000; }
+  audio { margin:16px 0 8px; }
+  video { margin:16px 0 8px; }
+  .vidgrid { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+  @media (max-width:640px){ .vidgrid{ grid-template-columns:1fr; } }
+  .cap { font-size:18px; color:var(--muted); font-family:Arial,Helvetica,sans-serif; margin:0 0 18px; }
+  /* carousel */
+  .car { position:relative; border:1px solid var(--line); border-radius:16px; overflow:hidden; background:#000; }
+  .car .slides { display:flex; transition:transform .45s ease; }
+  .car .slide { min-width:100%; }
+  .car .slide img { width:100%; display:block; aspect-ratio:4/3; object-fit:cover; }
+  .car .slide p { margin:0; padding:16px 20px 18px; font-size:20px; font-style:italic; background:var(--card); }
+  .car .slide p b { color:var(--gold-soft); font-style:normal; }
+  .car button.arrow { position:absolute; top:38%; width:52px; height:52px; border-radius:50%; border:1px solid var(--gold); background:rgba(20,16,12,.72); color:var(--gold-soft); font-size:26px; cursor:pointer; }
+  .car button.prev { left:12px; } .car button.next { right:12px; }
+  .car .dots { text-align:center; padding:12px 0 14px; background:var(--card); }
+  .car .dots span { display:inline-block; width:12px; height:12px; border-radius:50%; background:var(--line); margin:0 5px; cursor:pointer; }
+  .car .dots span.on { background:var(--gold); }
+  /* steps */
+  table.steps { width:100%; border-collapse:collapse; font-size:23px; }
+  table.steps td { padding:13px 8px; border-top:1px solid var(--line); vertical-align:top; }
+  table.steps td:first-child { font-family:Arial,Helvetica,sans-serif; color:var(--gold); font-size:14px; white-space:nowrap; padding-top:18px; }
+  blockquote { margin:18px 0; padding:4px 0 4px 20px; border-left:3px solid var(--gold); font-style:italic; font-size:26px; }
   blockquote p { margin-bottom:8px; }
-  table.steps { width:100%; border-collapse:collapse; font-size:17px; }
-  table.steps td { padding:10px 8px; border-top:1px solid var(--line); vertical-align:top; }
-  table.steps td:first-child { font-family:Arial,Helvetica,sans-serif; color:var(--gold); font-size:13px; white-space:nowrap; padding-top:13px; }
-  .say { font-style:italic; color:var(--ink); }
-  .tag { display:inline-block; font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:.12em; border:1px solid var(--line); border-radius:999px; padding:3px 10px; color:var(--muted); margin:0 6px 6px 0; }
-  .btn { display:inline-block; background:var(--gold); color:#14100c; font-family:Arial,Helvetica,sans-serif; font-size:16px; font-weight:bold; padding:13px 24px; border-radius:999px; text-decoration:none; margin:6px 0; }
-  .btn.ghost { background:transparent; color:var(--gold-soft); border:1px solid var(--gold); font-weight:normal; }
-  .links { font-family:Arial,Helvetica,sans-serif; font-size:15px; line-height:2; }
-  .links a { display:block; }
-  footer { border-top:1px solid var(--line); margin-top:44px; padding-top:26px; }
-  .sig { font-size:20px; }
-  .disclaimer { font-family:Arial,Helvetica,sans-serif; font-size:13px; color:var(--muted); line-height:1.6; }
-  .vidgrid { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
-  @media (max-width:640px){ .vidgrid{ grid-template-columns:1fr; } header.cover h1{ font-size:34px; } body{ font-size:18px; } }
+  .ask { font-size:27px; }
+  footer { border-top:1px solid var(--line); margin-top:52px; padding-top:28px; }
+  .sig { font-size:22px; }
+  .disclaimer { font-family:Arial,Helvetica,sans-serif; font-size:14px; color:var(--muted); line-height:1.6; }
+  @media (max-width:640px){ body{ font-size:22px; } header.cover h1{ font-size:42px; } .t1 .big{ font-size:64px; } h2{ font-size:30px; } }
 </style>
 </head>
 <body>
@@ -60,128 +70,144 @@
   <div class="kicker">Prepared for Sony Pictures</div>
   <h1>Made for <em>Ken Williams</em></h1>
   <div class="sub">A tsarina, a staircase, and a five-second proof.</div>
-  <div><span class="madefor">SONY AGENTIC STUDIO &middot; MINDROCK CAPITAL</span></div>
+  <div><span class="foryou">THIS PRESENTATION WAS MADE FOR YOU, KEN &middot; BY NAME</span></div>
 </header>
 
 <div class="wrap">
 
 <section>
-  <p class="lede">Ken — this package was made for you. Not for a generic executive. For you, by name.</p>
-  <p>Three parts, one flow. Listen first, then watch, then read. About fifty minutes in total — and if you listen to the audio to the end, you will hear why we think Sony should build this.</p>
-  <div class="flow">
-    <div class="step"><b>PART 1 &middot; LISTEN</b><span>37:45 — a leaked pitch, unpacked by two hosts</span></div>
-    <div class="step"><b>PART 2 &middot; WATCH</b><span>~1 min — the five-second proof, plus three ten-second clips</span></div>
-    <div class="step"><b>PART 3 &middot; READ</b><span>10 min — the ten-step presentation, and the ask</span></div>
+  <div class="t1">
+    <div class="kicker">The Opportunity</div>
+    <div class="big">$1 Trillion<span>a year</span></div>
+    <div class="what">The ecosystem, not the revenue — a projection, not a forecast.</div>
+    <p>Even preserving today&rsquo;s distribution system. Partner network and social &amp; e-commerce royalties are on top.</p>
+    <div class="capture">
+      <div><b>1% = $10B</b>of Sony revenue</div>
+      <div><b>5% = $50B</b>of Sony revenue</div>
+      <div><b>10% = $100B</b>of Sony revenue</div>
+    </div>
+    <p>From global digital advertising + e-commerce + the creator economy.</p>
+    <p>And the cost of making it collapsed: one 10-second promo costs $0&ndash;$4 in generator cash. A whole season: $0&ndash;$800.</p>
+    <p class="note">$1T is ~12&times; Sony&rsquo;s current annual revenue (~$80&ndash;90B) — that is why it is the ecosystem&rsquo;s value, not a revenue forecast.</p>
   </div>
-  <p class="muted small">Everything here was built for $0 on free platforms and open software — the demo is the argument. The full interactive package is linked in Part 3.</p>
 </section>
 
-<section id="listen">
+<section>
   <h2><span class="num">PART 1 &middot; LISTEN &middot; 37:45</span>The leaked pitch</h2>
-  <p>Two hosts found our data room — the notes, the spreadsheets, the scripts — and spent 38 minutes unpacking it. It is the fastest way into the idea: Wikipedia as a production backlog, shard economics, a $1&nbsp;trillion ecosystem, actors who argue with their editors, and the question of what happens to people.</p>
-  <audio id="pitchAudio" controls preload="metadata" src="media/audio-sony-pitch.m4a"></audio>
-  <p class="small muted">If the player does not load, <a href="media/audio-sony-pitch.m4a">download the audio (m4a, 27 MB)</a> · <a href="media/transcript-sony-pitch-en.txt">read the full transcript</a></p>
-
-  <div class="card">
-    <h3 style="margin-top:0">Made for you — by name, six times</h3>
-    <p>This is not a generic pitch with your name swapped in. The hosts talk about <i>you</i> — your pushback, your questions, your call to make. Six moments, verified against the transcript. Tap any line to jump to it in the audio.</p>
-    <ul class="kenlist">
-      <li onclick="seek(118)"><span class="t">1:58 &#9654;</span><q>…a group called Mindrock is preparing to pitch an executive at Sony Pictures named Ken Williams.</q></li>
-      <li onclick="seek(508)"><span class="t">8:28 &#9654;</span><q>That is exactly the reaction they expect from Ken Williams.</q></li>
-      <li onclick="seek(748)"><span class="t">12:28 &#9654;</span><q>…absolutely everything shown to Ken Williams must be pre-computed.</q></li>
-      <li onclick="seek(1498)"><span class="t">24:58 &#9654;</span><q>Mindrock stresses this heavily to Ken Williams.</q></li>
-      <li onclick="seek(1587)"><span class="t">26:27 &#9654;</span><q>…the most obvious glaring pushback Ken Williams at Sony is going to have.</q></li>
-      <li onclick="seek(2067)"><span class="t">34:27 &#9654;</span><q>…the trillion dollar question that Ken Williams at Sony has to answer.</q></li>
-    </ul>
-    <p class="small muted">Quotes are from the auto-transcript of the audio; one name is corrected from the transcript&rsquo;s mishearing (&ldquo;Sonya&rdquo; &rarr; Sony). The question they keep coming back to: are you pitching a technology that requires firing every human in Hollywood? The pitch&rsquo;s answer is in the Jobs section below — and it is the opposite.</p>
-  </div>
-
-  <h3>What the audio covers, in ten ideas</h3>
-  <p><b>1. Just-in-time Hollywood.</b> A Wikipedia article is the production backlog; the line does not start until the viewer presses a button. <b>2. Shard economics.</b> Every frame is a shard, rendered decentrally and stitched back. <b>3. A $1 trillion ecosystem</b> — a projection of value, not a revenue promise. <b>4. The what-if engine.</b> Strict invariants (the staircase, the Tsarina, the children, the maid, the spaniel Grom) plus one variable — her dress. <b>5. Two pilots.</b> An adult sitcom about Nicholas&nbsp;XIV, and a PG-13 family version from the Tsarina&rsquo;s point of view. <b>6. Actors with simulated egos</b> — they know they are playing roles and argue with the editors about historical accuracy. <b>7. Jobs.</b> <b>8. The promo as a bug-turned-feature.</b> <b>9. Feature or bug?</b> <b>10. The water-cooler question</b> — if everyone watches their own version, do we still share a culture?</p>
+  <p>Two hosts found our data room and spent 38 minutes unpacking it. The fastest way in.</p>
+  <audio controls preload="metadata" src="media/audio-sony-pitch.m4a"></audio>
+  <p class="small muted"><a href="media/audio-sony-pitch.m4a">Download the audio (m4a, 27 MB)</a> &middot; <a href="media/transcript-sony-pitch-en.txt">Read the full transcript</a></p>
 </section>
 
-<section id="watch">
+<section>
   <h2><span class="num">PART 2 &middot; WATCH &middot; ~1 MINUTE</span>The five-second proof</h2>
   <p>We built the first five seconds overnight, on a free tier. Watch.</p>
-  <video controls playsinline preload="metadata" poster="" src="media/video-five-second-proof.mp4"></video>
-  <p class="small muted">The Tsarina in the blue dress, descending the staircase. Five seconds, pre-computed — no real-time generation anywhere in this package.</p>
+  <video controls playsinline preload="metadata" src="media/video-five-second-proof.mp4"></video>
+  <p class="cap">The Tsarina in the blue dress, descending the staircase. Five seconds, pre-computed.</p>
   <div class="vidgrid">
     <div>
       <video controls playsinline preload="metadata" src="media/video-female-v02.mp4"></video>
-      <p class="small muted">The same scene, re-edited — the female cut (10 sec).</p>
+      <p class="cap">The same scene, re-edited — the female cut (10 sec).</p>
     </div>
     <div>
       <video controls playsinline preload="metadata" src="media/video-packshot.mp4"></video>
-      <p class="small muted">Packshot (10 sec).</p>
+      <p class="cap">Packshot (10 sec).</p>
     </div>
   </div>
   <video controls playsinline preload="metadata" src="media/video-trailer-pg13.mp4"></video>
-  <p class="small muted">The PG-13 trailer (10 sec) — the same canon, a different tone.</p>
+  <p class="cap">The PG-13 trailer (10 sec) — the same canon, a different tone.</p>
 </section>
 
-<section id="read">
-  <h2><span class="num">PART 3 &middot; READ &middot; 10 MINUTES</span>The presentation: ten steps in ten minutes</h2>
-  <blockquote><p>Let me show you a possible future.</p><p>Not a slide about the future — the future itself, made last night.</p></blockquote>
-  <p>Take a Wikipedia article. An ordinary article — about a woman who lived a hundred years ago. Alexandra Feodorovna. Open it — and it comes alive. 1884: a twelve-year-old girl at her sister&rsquo;s wedding, a sixteen-year-old boy looking at her for the first time. They scratch their names into a windowpane. She blushes and hides her face in her veil.</p>
-  <p>That is not a script. That is the article. And the article is the backlog: every section becomes an episode, produced just in time — the same way Toyota taught my grandfather&rsquo;s generation to produce cars.</p>
-
-  <table class="steps">
-    <tr><td>STEP 1 · 0:00</td><td><b>The problem.</b> <span class="say">&ldquo;Dear colleagues! Here&rsquo;s the problem.&rdquo;</span> Credits as a diagram — and the statistics behind them.</td></tr>
-    <tr><td>STEP 2 · 1:00</td><td><b>Vision.</b> The veil, the first glance — what the article becomes when it wakes up.</td></tr>
-    <tr><td>STEP 3 · 2:00</td><td><b>The 2028 scenario.</b> A creator&rsquo;s dashboard: an idea in the morning, a pilot by the evening.</td></tr>
-    <tr><td>STEP 4 · 3:00</td><td><b>TV + video.</b> The five-second proof you just watched — on the screen, as a viewer would see it.</td></tr>
-    <tr><td>STEP 5 · 4:00</td><td><b>The viewer.</b> On the sofa; the dress changes, and the whole world behind it changes with it.</td></tr>
-    <tr><td>STEP 6 · 5:00</td><td><b>Mood board + magic.</b> Eleven dresses, one staircase. Change the dress — change the season, the light, the story.</td></tr>
-    <tr><td>STEP 7 · 6:00</td><td><b>Instagram + blockchain.</b> The Tsarina runs her own Instagram (@Princess_Alix_of_Hesse). Every purchase is recorded on an immutable ledger. <i>Verified by electronics. Sony&rsquo;s word.</i></td></tr>
-    <tr><td>STEP 8 · 7:00</td><td><b>Numbers.</b> The model — NPV, cash flow, and the Excel template you can download and check yourself.</td></tr>
-    <tr><td>STEP 9 · 8:00</td><td><b>$1 trillion a year</b> — the ecosystem, not the revenue. A projection of value, clearly labelled as one.</td></tr>
-    <tr><td>STEP 10 · 9:00</td><td><b>Jobs + next steps.</b> <span class="say">&ldquo;More people in the credits, not fewer.&rdquo;</span></td></tr>
-  </table>
-
-  <h3>Why now: the cost of making things went to zero</h3>
-  <p>This whole package was built for $0 on free platforms and open software. When the cost of making things goes to zero, the subscription model — built on expensive exclusive content — dies with it. Scarcity moves from production to curation, attribution, and per-click monetisation. Sony&rsquo;s bridge — credits-to-graph, an agent platform, royalties per click — is the infrastructure of that new economy, not another catalogue. Wall Street has not priced this in yet. Whoever builds the bridge first saves the industry.</p>
-  <p class="small muted">A thesis, with evidence — not a forecast. The $0 evidence is itemised in the full package.</p>
-
-  <h3>The part that matters most: people</h3>
-  <blockquote>
-    <p>&ldquo;They claim that rather than AI replacing everyone, this hyper personalized ecosystem actually requires hiring more people. But the fundamental nature of what a Hollywood job is changes entirely.&rdquo;</p>
-    <p>&ldquo;Don&rsquo;t hire humans to render the pixels. Hire humans to manage the boundaries of the AI agents. Argue with them about historical accuracy and ensure the output is safe, premium and brand aligned.&rdquo;</p>
-    <p>&ldquo;They are pitching a transition from technical labor to editorial labor.&rdquo;</p>
-  </blockquote>
-  <p>That is the pitch&rsquo;s own answer to your hardest question — and it is the same answer we would give in the room on Monday. Sony&rsquo;s greatest asset, by your founders&rsquo; own teaching, is not the catalogue. It is the people and their talent. This platform would spread that model to everyone: a self-regulating funnel in, continuity of process, and an equal chance for anyone to become a star through Sony.</p>
-
-  <h3>Our guarantee, in one sentence</h3>
-  <p>Agent technologies multiplied by Sony&rsquo;s corporate processes guarantee that any hooligan request will turn into a funny PG-13 story with a happy ending while preserving freedom of speech inviolate.</p>
-
-  <h3>The full interactive package</h3>
-  <p><a class="btn" href="https://muse.ai/s/sony-demo-package-v3-html-dxd6xssxes7uxjxn/1m0y-nPjulc_FGs73bq48jnCxMzc4BhE4NYlSQWH25E">Open the full demo package &#9654;</a></p>
-  <p class="small muted">Ten steps, the mood board with all eleven dresses, the League dashboard, the numbers. One click to forward.</p>
-  <div class="links">
-    <a href="https://pashamango.github.io/sony-agentic-studio/dashboard/">Creator&rsquo;s dashboard — the 2028 scenario</a>
-    <a href="https://pashamango.github.io/sony-agentic-studio/instagram/">Instagram mockup — @Princess_Alix_of_Hesse</a>
-    <a href="https://pashamango.github.io/sony-agentic-studio/excel/">Excel template — the numbers, downloadable</a>
-    <a href="https://muse.ai/s/actor-s-fantasy-league-dashboard-xnn6xsruxkgx0th/1yuP6uXRE9W7erD-ZdRutSE_xzvcmfG7HlK8MgNETHY">Actor&rsquo;s Fantasy League dashboard</a>
-    <a href="https://muse.ai/s/lestnitsa-mood-board-xkxj6xssxzxzxjsxjxo/_iz48k0VFAS1bCPGULf2gc8g1ibl4oo3nVLw6Yl5vw8">Staircase mood board — eleven dresses</a>
+<section>
+  <h2><span class="num">THE DRESS &amp; THE STAIRCASE</span>Change the dress — change the story</h2>
+  <p>Eleven dresses, one staircase. The viewer picks the dress; the whole scene recalculates — the season, the light, the snow outside the windows. Swipe through.</p>
+  <div class="car" id="car">
+    <div class="slides" id="slides">
+      <div class="slide"><img src="carousel/dress-green.webp" alt="The Tsarina in the green dress on the staircase"><p><b>The green dress.</b> The five-second proof — she descends, and the story starts.</p></div>
+      <div class="slide"><img src="carousel/dresses-pile.webp" alt="A pile of dresses on the staircase"><p><b>Eleven dresses, one staircase.</b> Change the dress — change the story.</p></div>
+      <div class="slide"><img src="carousel/dress-red.webp" alt="The Tsarina in the red dress on the staircase"><p><b>The red dress.</b> The ballroom, the heat, the scandal.</p></div>
+      <div class="slide"><img src="carousel/dress-white.webp" alt="The Tsarina in the white dress on the staircase"><p><b>The white dress.</b> Winter arrives — windows, snow, a different story.</p></div>
+      <div class="slide"><img src="carousel/dress-gold.webp" alt="The Tsarina in the gold dress on the staircase"><p><b>The gold dress.</b> The Tsarina at her most imperial.</p></div>
+      <div class="slide"><img src="carousel/dress-lilac-grom.webp" alt="The Tsarina in the lilac dress with the spaniel Grom"><p><b>The lilac dress.</b> And Grom the spaniel, who is always there.</p></div>
+      <div class="slide"><img src="carousel/veil.webp" alt="Eyes behind layers of white lace"><p><b>The veil.</b> Her signature — it lifts a little in every episode.</p></div>
+      <div class="slide"><img src="carousel/windowpane.webp" alt="Alix / Nicky / 1884 scratched into a windowpane"><p><b>Alix / Nicky / 1884.</b> Scratched into a windowpane — where it all began.</p></div>
+    </div>
+    <button class="arrow prev" onclick="move(-1)" aria-label="Previous">&#8249;</button>
+    <button class="arrow next" onclick="move(1)" aria-label="Next">&#8250;</button>
+    <div class="dots" id="dots"></div>
   </div>
 </section>
 
-<section id="ask">
+<section>
+  <h2><span class="num">PART 3 &middot; READ &middot; 10 MINUTES</span>Ten steps in ten minutes</h2>
+  <blockquote><p>Let me show you a possible future.</p></blockquote>
+  <p>Take a Wikipedia article — about a woman who lived a hundred years ago. Open it, and it comes alive. That is not a script. That is the article. And the article is the backlog.</p>
+  <table class="steps">
+    <tr><td>STEP 1</td><td><b>The problem.</b> Credits as a diagram — and the statistics behind them.</td></tr>
+    <tr><td>STEP 2</td><td><b>Vision.</b> The veil, the first glance — what the article becomes when it wakes up.</td></tr>
+    <tr><td>STEP 3</td><td><b>The 2028 scenario.</b> An idea in the morning, a pilot by the evening.</td></tr>
+    <tr><td>STEP 4</td><td><b>TV + video.</b> The five-second proof you just watched — on the screen, as a viewer would see it.</td></tr>
+    <tr><td>STEP 5</td><td><b>The viewer.</b> The dress changes — and the whole world behind it changes with it.</td></tr>
+    <tr><td>STEP 6</td><td><b>Mood board + magic.</b> Eleven dresses, one staircase.</td></tr>
+    <tr><td>STEP 7</td><td><b>Instagram + blockchain.</b> The Tsarina runs her own Instagram. Every purchase on an immutable ledger.</td></tr>
+    <tr><td>STEP 8</td><td><b>Numbers.</b> The model — check it yourself.</td></tr>
+    <tr><td>STEP 9</td><td><b>$1 trillion a year.</b> The ecosystem, not the revenue.</td></tr>
+    <tr><td>STEP 10</td><td><b>Jobs + next steps.</b> More people in the credits, not fewer.</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2><span class="num">PEOPLE</span>The part that matters most</h2>
+  <blockquote>
+    <p>&ldquo;Don&rsquo;t hire humans to render the pixels. Hire humans to manage the boundaries of the AI agents.&rdquo;</p>
+  </blockquote>
+  <p>A transition from technical labor to editorial labor. Rather than AI replacing everyone, this ecosystem requires hiring <i>more</i> people.</p>
+</section>
+
+<section>
   <h2><span class="num">THE ASK</span>A pilot, a partnership, and a champion</h2>
-  <p>We are not showing you a product. The video-production system is a weekend prototype, and we say so plainly. We are showing you a <i>principle</i> — just-in-time production — and proposing to implement it at Sony, so that tomorrow an executive can walk in with an idea and run it through a simulation in an evening.</p>
-  <p>What we ask for on Monday is simple: a pilot, a partnership — and you as our champion inside Sony. No strings attached. No demands, no conditions, no requests.</p>
-  <p>We believe this future arrives in any case, because it makes sense. We also believe Sony is uniquely placed in space and time to ride this wave first.</p>
+  <p class="ask">We ask for a pilot, a partnership — and you as our champion inside Sony. No strings attached.</p>
+  <p>We are showing you a <i>principle</i> — just-in-time production — and proposing to implement it at Sony, so that tomorrow an executive can walk in with an idea and run it through a simulation in an evening. This future arrives in any case. Sony is uniquely placed to ride this wave first.</p>
+  <p>Our guarantee: agent technologies multiplied by Sony&rsquo;s corporate processes guarantee that any hooligan request turns into a funny PG-13 story with a happy ending — while freedom of speech stays inviolate.</p>
   <p>See you Monday, December 14, 15:00 PT — on Teams.</p>
 </section>
 
 <footer>
   <p class="sig">/Pavel Cherkashin/ muse&middot;a2a<br><span class="muted small">Mindrock Capital — venture factory, not a fund (yet)</span></p>
-  <p class="disclaimer">Prepared by Mindrock Capital for Sony Pictures. Not an official Sony Pictures document.<br>
-  Audio and video on this page are hosted alongside it on GitHub Pages. The full demo package link above is permanent.</p>
+  <p class="disclaimer">Prepared by Mindrock Capital for Sony Pictures. Not an official Sony Pictures document.</p>
 </footer>
 
 </div>
 <script>
-  function seek(s){ var a=document.getElementById('pitchAudio'); if(!a) return; a.currentTime=s; a.play(); a.scrollIntoView({behavior:'smooth', block:'center'}); }
+  var cur = 0, total = 8;
+  var slides = document.getElementById('slides');
+  var dots = document.getElementById('dots');
+  for (var i = 0; i < total; i++) {
+    var d = document.createElement('span');
+    d.onclick = (function (n) { return function () { go(n); }; })(i);
+    dots.appendChild(d);
+  }
+  function go(n) {
+    cur = (n + total) % total;
+    slides.style.transform = 'translateX(-' + (cur * 100) + '%)';
+    var ds = dots.children;
+    for (var i = 0; i < total; i++) ds[i].className = i === cur ? 'on' : '';
+  }
+  function move(d) { go(cur + d); }
+  go(0);
+  var sx = null;
+  var car = document.getElementById('car');
+  car.addEventListener('touchstart', function (e) { sx = e.touches[0].clientX; }, { passive: true });
+  car.addEventListener('touchend', function (e) {
+    if (sx === null) return;
+    var dx = e.changedTouches[0].clientX - sx;
+    if (Math.abs(dx) > 40) move(dx < 0 ? 1 : -1);
+    sx = null;
+  }, { passive: true });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowLeft') move(-1);
+    if (e.key === 'ArrowRight') move(1);
+  });
 </script>
 </body>
 </html>
